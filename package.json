@@ -1,0 +1,17 @@
+{
+  "name": "cc-plugin-marketplace",
+  "version": "1.0.0",
+  "description": "Plugin marketplace system for CC",
+  "main": "src/index.js",
+  "bin": {
+    "cc-plugin": "src/cli.js"
+  },
+  "scripts": {
+    "marketplace:add": "node src/cli.js marketplace add",
+    "plugin:install": "node src/cli.js plugin install",
+    "plugin:list": "node src/cli.js plugin list",
+    "marketplace:list": "node src/cli.js marketplace list"
+  },
+  "keywords": ["plugin", "marketplace", "superpowers"],
+  "license": "MIT"
+}

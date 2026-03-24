@@ -1,0 +1,12 @@
+{
+  "plugins": [
+    {
+      "name": "superpowers",
+      "marketplace": "superpowers-marketplace",
+      "marketplaceSource": "obra/superpowers-marketplace",
+      "version": "latest",
+      "installedAt": "2026-03-24T00:18:04.135Z",
+      "enabled": true
+    }
+  ]
+}

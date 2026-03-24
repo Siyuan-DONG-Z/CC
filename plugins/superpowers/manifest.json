@@ -1,0 +1,7 @@
+{
+  "name": "superpowers",
+  "marketplace": "obra/superpowers-marketplace",
+  "version": "latest",
+  "description": "superpowers plugin from obra/superpowers-marketplace",
+  "enabled": true
+}
